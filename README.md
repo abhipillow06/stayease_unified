@@ -41,3 +41,11 @@ To support instant interactions, the backend utilizes a **real-time event-driven
    ```bash
    flutter build apk --release
    ```
+
+
+## Team Members
+
+Abhijith Pillai
+Kiran R Nair
+Pavithra Thambi
+Joannah Santosh
