@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "398573510621",
+    "project_id": "stayease-production",
+    "storage_bucket": "stayease-production.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398573510621:android:dbd6b07e04b68d68d2e034",
+        "android_client_info": {
+          "package_name": "com.example.hotel_smart_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHfQ-NG534_qcSgFxyMT2hVG2Il7opoeU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

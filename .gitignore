@@ -1,1 +1,7 @@
 stayease_backend/*.json
+node_modules/
+*.rar
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
